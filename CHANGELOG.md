@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.3](https://github.com/namecheap/terraform-provider-jenkins/compare/v1.5.2...v1.5.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/bndr/gojenkins from 1.3.0 to 1.4.0 in the gomod group ([#296](https://github.com/namecheap/terraform-provider-jenkins/issues/296)) ([3633771](https://github.com/namecheap/terraform-provider-jenkins/commit/36337716db9fad5a511399364a7bb3b8c21942ba))
+
 ## [1.5.2](https://github.com/namecheap/terraform-provider-jenkins/compare/v1.5.1...v1.5.2) (2026-12-10)
 
 
