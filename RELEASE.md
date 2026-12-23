@@ -67,6 +67,11 @@ git tag vX.Y.Z
 git push origin vX.Y.Z
 ```
 
+Only repository admins and organization owners can push the tag. A ruleset
+blocks creating, moving and deleting `v*` tags for everyone else, because any
+such tag publishes a signed release. release-please is allowed through its
+GitHub App. A push without that access fails with `GH013`.
+
 The Release workflow runs as usual, but GoReleaser creates the GitHub Release
 with an empty body. Paste the `CHANGELOG.md` entry in by hand.
 
